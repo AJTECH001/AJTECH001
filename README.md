@@ -17,7 +17,7 @@ and protocol auditing. I ship tools that other people actually run.
 | **[sentinel-vm](https://github.com/AJTECH001/sentinel-vm)** | Always-on AI/agent security sensor — watches the MCP ecosystem and alerts on poisoned tool metadata. |
 | **[mcp-desc-lint](https://github.com/AJTECH001/mcp-desc-lint)** | Linter that finds poisoned MCP tool descriptions, shadowing and rug-pulls. **Published on [PyPI](https://pypi.org/project/mcp-desc-lint/).** |
 | **[audit-reports](https://github.com/AJTECH001/audit-reports)** | Collection of my smart-contract security audit reports. |
-| **[Prova](https://github.com/AJTECH001/Prova)** | On-chain trade-credit insurance for SMEs. |
+| **[LSH](https://github.com/AJTECH001/LSH)** | LiquidationShield — trustless, keeper-free cross-chain DeFi liquidation protection (Reactive Network + Uniswap v4). |
 | **[StealthPay](https://github.com/AJTECH001/StealthPay)** | Private-yet-verifiable payments. |
 | **[CastPay](https://github.com/AJTECH001/CastPay)** | Gasless USDC payments for Farcaster. |
 
